@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Menu Template</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="top-navbar">
+    <div class="nav-brand">أكيلة 🍔</div>
+    <div class="nav-links">
+      <button onclick="showPage('landing-page')"><i class="fas fa-home"></i> الرئيسية</button>
+      <button onclick="showPage('menu-page')"><i class="fas fa-utensils"></i> المنيو</button>
+    </div>
+  </nav>
+  <div id="landing-page" class="page-section">
+    <div class="landing-content">
+      <img src="https://cdn-icons-png.flaticon.com/512/3170/3170733.png" alt="Logo" class="logo">
+      <h1 class="brand-name">أكيلة ريستورانت</h1>
+      <p class="brand-desc">أفضل تجربة طعام في المدينة</p>
+      <button class="start-btn" onclick="showPage('menu-page')">عرض قائمة الطعام <i class="fas fa-arrow-left"></i></button>
+      <div class="social-media">
+        <a href="#" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" title="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" title="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+  <div id="menu-page" class="page-section hidden">
+    <nav class="categories-nav">
+      <button class="cat-btn active" onclick="filterCategory('all')">الكل</button>
+      <button class="cat-btn" onclick="filterCategory('food')">أطباق رئيسية</button>
+      <button class="cat-btn" onclick="filterCategory('cold-drinks')">مشروبات باردة</button>
+      <button class="cat-btn" onclick="filterCategory('hot-drinks')">مشروبات ساخنة</button>
+      <button class="cat-btn" onclick="filterCategory('desserts')">حلويات</button>
+      <button class="cat-btn" onclick="filterCategory('addons')">إضافات</button>
+    </nav>
+    <div id="menu-container" class="menu-container">
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
